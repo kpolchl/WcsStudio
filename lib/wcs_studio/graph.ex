@@ -117,6 +117,6 @@ defmodule WcsStudio.Graph do
   defp maybe_filter_dance_type(query, id), do: where(query, [p], p.dance_type_id == ^id)
 
   defp node_label(:both_hands), do: "Both hands"
-  defp node_label(:starting_position), do: "Starting position"
+  defp node_label(:starting_position), do: "Closed position"
   defp node_label(h), do: Pattern.hands_label(h)
 end

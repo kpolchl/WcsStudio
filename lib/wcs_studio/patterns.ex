@@ -217,7 +217,9 @@ defmodule WcsStudio.Pattern do
       {"Left / Left", :left_left},
       {"Left / Right", :left_right},
       {"Right / Right", :right_right},
-      {"Right / Left", :right_left}
+      {"Right / Left", :right_left},
+      {"Both hands", :both_hands},
+      {"Closed position", :starting_position} # kinda lazy but I don't want to do another migration
     ]
   end
 
@@ -226,6 +228,8 @@ defmodule WcsStudio.Pattern do
   def hands_label(:left_right), do: "Left / Right"
   def hands_label(:right_left), do: "Right / Left"
   def hands_label(:right_right), do: "Right / Right"
+  def hands_label(:both_hands), do: "Both hands"
+  def hands_label(:starting_position), do: "Closed position" # kinda lazy but I don't want to do another migration
   def hands_label(nil), do: "—"
   def hands_label(other), do: to_string(other)
 

@@ -103,7 +103,7 @@ defmodule WcsStudioWeb.GraphViewLive do
   end
 
   defp legend_label(:both_hands), do: "Both hands"
-  defp legend_label(:starting_position), do: "Starting position"
+  defp legend_label(:starting_position), do: "Closed position"
   defp legend_label(h), do: Pattern.hands_label(h)
 
   @impl true
@@ -194,7 +194,7 @@ defmodule WcsStudioWeb.GraphViewLive do
           style="backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);"
         >
           <span class="text-[9px] uppercase tracking-widest text-slate-500">
-            {gettext("Arrow colour = starting hands")}
+            {gettext("Arrow colour = closed position")}
           </span>
           <div
             :for={{hand, color} <- @legend}

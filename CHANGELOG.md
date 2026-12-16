@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.2] - 2026-12-16
+
+### Changed
+- Renamed in graph view "Starting position" to "Closed Position"
+- Added closed position + both hands to update/add pattern modal
+
 ## [1.4.1] - 2026-12-13
 
 ### Security
