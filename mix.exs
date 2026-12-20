@@ -64,7 +64,7 @@ defmodule WcsStudio.MixProject do
       {:bcrypt_elixir, "~> 4.0"},
       {:lazy_html, ">= 0.1.8", only: :test},
       {:image, "~> 1.0"},
-      {:resend, "~> 0.4.0"},
+      {:resend, "~> 1.0.0"},
       {:hackney, "~> 4.0", override: true},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
       {:sobelow, "~> 0.19.0", only: [:dev, :test], runtime: false}
